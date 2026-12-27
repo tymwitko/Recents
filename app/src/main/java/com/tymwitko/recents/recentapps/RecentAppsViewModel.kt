@@ -153,6 +153,7 @@ class RecentAppsViewModel(
         setting,
         isChecked
       )
+      if (setting == WhitelistSettingType.SHOW) fetchApps()
     }
   }
 
